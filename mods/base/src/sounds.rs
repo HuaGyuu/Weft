@@ -154,5 +154,5 @@ pub fn register(r: &mut Registry) {
         ])
         .category(&sound_categories::PLAYERS)
         .range(16.0)
-        .volume(6.0);
+        .pitch(0.85, 1.15);
 }
